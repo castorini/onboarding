@@ -100,9 +100,10 @@ Sometimes, this channel is full of activity (particularly at the start of semest
 Start by scrolling around and reading recent activity in the channel to find out what everyone's been up to.
 We keep a [backlog](https://github.com/castorini/ura-projects/issues) of things for URAs to work on; worth browsing through, but may not be totally up to date.
 
-A strategic direction...
-
 From here, your natural question is: Once I've onboarded, what do I do?
+
+I've written [a guide](ura-next.md) that directly addresses that question.
+(As of December 2026, I haven't integrated the two pages yet.)
 
 I'll answer that question with another question.
 I often give the following advice, which is applicable here: start at the end and work backwards.

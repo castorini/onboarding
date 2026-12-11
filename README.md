@@ -26,5 +26,4 @@ Instead, consolidate your edits into a single pull request for each repo.
 
 ## Resources
 
-+ [Transform Google Colab to a GPU instance with full SSH access](docs/colab-instructions.md)
 + [Guide to ComputeCanada GPU resources](docs/cc-guide.md)
